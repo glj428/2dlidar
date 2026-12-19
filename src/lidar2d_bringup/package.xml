@@ -1,0 +1,16 @@
+<package format="3">
+  <name>lidar2d_bringup</name>
+  <version>0.1.0</version>
+  <description>Handheld X3 mapping with RF2O and SLAM Toolbox</description>
+  <maintainer email="cristina@localhost.local">cristina</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>ydlidar_ros2_driver</exec_depend>
+  <exec_depend>rf2o_laser_odometry</exec_depend>
+  <exec_depend>slam_toolbox</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>
