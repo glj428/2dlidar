@@ -9,14 +9,26 @@ Visualization Manager:
       Name: Grid
       Enabled: true
       Cell Size: 0.1
+      Plane Cell Count: 60
+      Alpha: 0.28
+    - Class: rviz_default_plugins/Axes
+      Name: Origin - Red X  Green Y
+      Enabled: true
+      Reference Frame: laser
+      Length: 0.35
+      Radius: 0.015
     - Class: rviz_default_plugins/LaserScan
       Name: X3
       Enabled: true
       Topic:
         Value: /scan
         Reliability Policy: Best Effort
-      Size (m): 0.03
+      Style: Points
+      Size (Pixels): 6
+      Color Transformer: FlatColor
+      Color: 255; 220; 45
+      Decay Time: 0
   Views:
     Current:
       Class: rviz_default_plugins/TopDownOrtho
-      Scale: 80
+      Scale: 180
